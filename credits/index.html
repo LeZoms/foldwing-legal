@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foldwing : crédits / Credits</title>
+<style>
+  body { margin: 0; background: #f7f1e3; color: #2a2733; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; overflow-wrap: anywhere; }
+  h1 { font-size: 1.7em; line-height: 1.2; margin: .6em 0 .1em; }
+  h2 { font-size: 1.2em; margin: 1.8em 0 .4em; color: #b3261e; }
+  h3 { font-size: 1.05em; margin: 1.2em 0 .3em; }
+  a { color: #1f4f8f; }
+  .langues { display: flex; flex-wrap: wrap; gap: 12px; font-weight: 600; }
+  .maj { color: #6a6474; font-size: .95em; }
+  table { width: 100%; border-collapse: collapse; margin: .6em 0; font-size: .95em; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid #d8cdb4; }
+  .futur { color: #b3261e; font-style: italic; }
+  .encadre { border: 1px solid #d8cdb4; border-radius: 8px; padding: 2px 16px; margin: .8em 0; font-size: .95em; background: #fffaf0; }
+  .bouton { display: inline-block; padding: 10px 18px; border-radius: 8px; background: #b3261e; color: #fff; font-weight: 700; text-decoration: none; }
+  hr { border: 0; border-top: 2px dashed #d8cdb4; margin: 56px 0 24px; }
+</style>
+</head>
+<body>
+<main>
+<nav class="langues"><a href="#fr">Français</a><a href="#en">English</a></nav>
+<section id="fr" lang="fr">
+<h1>Foldwing : crédits</h1>
+<ul>
+<li><strong>Un jeu de</strong> : Zyouk studio</li>
+<li><strong>Idée et direction</strong> : Ramzy ZEROUK</li>
+<li><strong>Code, dessins et sons</strong> : créés avec Claude, d'Anthropic</li>
+</ul>
+<h2>Police</h2>
+<p>Londrina Solid, © 2011 The Londrina Solid Authors (<a href="https://github.com/marcelommp/Londrina-Typeface">projet</a>), SIL Open Font License 1.1.</p>
+<h2>Musique et sons</h2>
+<ul>
+<li>Instruments FluidR3, de Frank Wen, licence MIT.</li>
+<li>Sons de victoire et de défaite : Zyouk studio.</li>
+</ul>
+<h2>Logiciels libres</h2>
+<table>
+<tr><th>Logiciel</th><th>Licence</th></tr>
+<tr><td><a href="https://capacitorjs.com">Capacitor</a></td><td>MIT</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/@capacitor-community/admob">@capacitor-community/admob</a></td><td>MIT</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/cordova-plugin-purchase">cordova-plugin-purchase</a></td><td>MIT</td></tr>
+</table>
+<p>Le texte complet des licences accompagne l'appli.</p>
+<p>Google Play et Android sont des marques de Google LLC.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+<h1>Foldwing: credits</h1>
+<ul>
+<li><strong>A game by</strong>: Zyouk studio</li>
+<li><strong>Idea and direction</strong>: Ramzy ZEROUK</li>
+<li><strong>Code, art and sounds</strong>: made with Claude, by Anthropic</li>
+</ul>
+<h2>Font</h2>
+<p>Londrina Solid, © 2011 The Londrina Solid Authors (<a href="https://github.com/marcelommp/Londrina-Typeface">project</a>), SIL Open Font License 1.1.</p>
+<h2>Music and sounds</h2>
+<ul>
+<li>FluidR3 instruments, by Frank Wen, MIT license.</li>
+<li>Victory and defeat sounds: Zyouk studio.</li>
+</ul>
+<h2>Open source software</h2>
+<table>
+<tr><th>Software</th><th>Licence</th></tr>
+<tr><td><a href="https://capacitorjs.com">Capacitor</a></td><td>MIT</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/@capacitor-community/admob">@capacitor-community/admob</a></td><td>MIT</td></tr>
+<tr><td><a href="https://www.npmjs.com/package/cordova-plugin-purchase">cordova-plugin-purchase</a></td><td>MIT</td></tr>
+</table>
+<p>The full license texts come with the app.</p>
+<p>Google Play and Android are trademarks of Google LLC.</p>
+</section>
+</main>
+<script>
+// Sans ancre, un navigateur qui n'est pas en français arrive sur la partie anglaise.
+if (!location.hash && !/^fr/i.test(navigator.language)) location.replace("#en");
+</script>
+</body>
+</html>
